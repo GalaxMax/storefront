@@ -1,0 +1,67 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2em;
+  text-align: center;
+}
+
+main {
+  color: black;
+  text-align: left;
+  background-color: aliceblue;
+  border: 0.3em solid lightskyblue;
+  border-radius: 4em;
+  padding: 1em;
+}
+
+label {
+  color: #1a1a1a;
+  font-weight: 500;
+  font-size: large;
+}
+
+input {
+  border-radius: 8px;
+  padding: 0.6em;
+  margin-bottom: 1em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  margin-top: 1em;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  padding: 0.3em;
+  margin-bottom: 0.5em;
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  border-radius: 8px;
+  border: #1a1a1a solid 1px;
+}
+
+li input {
+  margin: 0;
+  margin-left: 0.5em;
+  margin-right: 0.5em;
+}
+
+li h4 {
+  margin: 0;
+}
+
+li p {
+  margin: 0;
+  font-weight: 500;
+  margin-left: auto;
+}
